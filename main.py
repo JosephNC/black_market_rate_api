@@ -1,3 +1,4 @@
+import utils.session
 from fastapi import FastAPI
 from scraper import get_current_rates
 
